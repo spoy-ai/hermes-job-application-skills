@@ -22,7 +22,7 @@
 
 ### 运行结果
 
-![Hermes 并发完成三个招聘平台的运行结果](assets/hermes-job-application-result.png)
+![Hermes 并发完成三个招聘平台的运行结果](https://spoy-ai.github.io/hermes-job-application-skills/hermes-job-application-result.png)
 
 这次运行创建了三个新的 Worker Session，并行处理三个平台，最终完成了 `9/9` 个新的投递或沟通。主控先检查三个平台的登录状态，再把任务分别交给对应 Worker；所有 Worker 完成后，主控把岗位、公司、地点、薪资和验证结果统一汇总回来。
 
@@ -38,7 +38,7 @@
 
 OpenClaw 调用 Hermes 执行后，会把三个平台的完成数量、岗位信息和执行状态整理成一份结果返回：
 
-![通过 OpenClaw 调用 Hermes 并返回招聘平台执行结果](assets/openclaw-calls-hermes-result.png)
+![通过 OpenClaw 调用 Hermes 并返回招聘平台执行结果](https://spoy-ai.github.io/hermes-job-application-skills/openclaw-calls-hermes-result.png)
 
 这次调用同时处理了猎聘、智联招聘和 BOSS 直聘，每个平台完成 2 个新操作，共完成 `6/6`。对外层入口来说，它只负责传达意图和接收结果；登录检查、并发调度、平台操作和结果验证仍由 Hermes 及其 Worker 完成。
 
